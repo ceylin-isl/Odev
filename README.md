@@ -1,4 +1,5 @@
 
+
 # Elektromobil Güvenlik Kontrolü
 
 C programlama dili ile yazılmış, sürüş öncesi temel güvenlik ve durum kontrollerini yapan konsol uygulaması.
@@ -13,3 +14,6 @@ C programlama dili ile yazılmış, sürüş öncesi temel güvenlik ve durum ko
 ```bash
 gcc ödev.c -o odev
 ./odev
+
+# -dev
+
